@@ -1,0 +1,9 @@
+# Secrets
+.env
+
+# Output folders
+PDF/
+
+# Python Cache
+__pycache__/
+*.pyc
